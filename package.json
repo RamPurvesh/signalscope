@@ -1,0 +1,54 @@
+{
+  "name": "signalscope",
+  "version": "1.0.0",
+  "description": "SignalScope business performance investigations",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "tsx server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "start": "tsx server/index.ts --production",
+    "check": "tsc --noEmit",
+    "e2e": "playwright test",
+    "offline": "vite build --config vite.offline.ts",
+    "site": "VITE_BROWSER_ONLY=1 vite build",
+    "samples": "tsx scripts/samples.ts",
+    "test:offline": "node scripts/offline-test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/compression": "^1.8.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "compression": "^1.8.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "fflate": "^0.8.4",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lucide-react": "^1.96.0",
+    "papaparse": "^5.7.2",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "exceljs": {
+      "unzipper": "^0.12.5",
+      "uuid": "^11.1.1"
+    }
+  },
+  "private": true,
+  "devDependencies": {
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
