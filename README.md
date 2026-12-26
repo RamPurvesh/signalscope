@@ -12,7 +12,14 @@ No sign-up or setup. The demo comes with a made-up company called Northstar Syst
 2. Click **Next** to see where the sales gap is biggest.
 3. Click **Next** again and choose any deal to read the team's notes.
 
-[Download the offline demo](https://github.com/RamPurvesh/signalscope/raw/refs/heads/main/docs/download/SignalScope.zip) · Unzip the file and open **SignalScope.html** in your browser.
+## How to use SignalScope offline
+
+1. **Download once.** While online, [save SignalScope.zip](https://github.com/RamPurvesh/signalscope/raw/refs/heads/main/docs/download/SignalScope.zip) to your computer.
+2. **Unzip it.** In Downloads, right-click the ZIP and choose **Extract All** on Windows. On a Mac, double-click the ZIP.
+3. **Open the app.** In the new folder, double-click **SignalScope.html**. If it opens as text, right-click it and choose **Open with → Chrome** or **Edge**.
+4. **Try it without Wi-Fi.** Click **Guided demo** in the left menu, then **Next**. The sample data, spreadsheet imports and PDF reports work offline.
+
+To use it again, reopen **SignalScope.html** in the same browser on the same computer. Changes stay in that browser and won’t sync with the live demo. Save important reports before clearing browser data.
 
 ![Check sales, find the gap, read the notes, then pick a task and decide who can help.](docs/images/how-it-works.svg)
 
