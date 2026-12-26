@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title description">
+<title id="title">How SignalScope works</title>
+<desc id="description">Compare the goal with sales, find the biggest gap, read the team’s notes and give someone a task.</desc>
+<rect width="1000" height="210" rx="18" fill="#10233e"/>
+<g fill="none" stroke="#90badf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M225 63h48l-8-8m8 8-8 8M475 63h48l-8-8m8 8-8 8M725 63h48l-8-8m8 8-8 8"/>
+</g>
+<g fill="#203d60"><circle cx="125" cy="63" r="36"/><circle cx="375" cy="63" r="36"/><circle cx="625" cy="63" r="36"/><circle fill="#114c51" cx="875" cy="63" r="36"/></g>
+<g fill="none" stroke="#8ac4ff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M109 46v33h34M118 70v-8m10 8V48m10 22V57"/>
+<circle cx="371" cy="59" r="13"/><path d="M380 69l12 12M371 54v5m0 5h.01"/>
+<path d="M611 48h28a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3h-14l-11 9v-9h-3a3 3 0 0 1-3-3V51a3 3 0 0 1 3-3zM617 57h16m-16 7h10"/>
+<path stroke="#6defca" d="M892 60v16a4 4 0 0 1-4 4h-26a4 4 0 0 1-4-4V50a4 4 0 0 1 4-4h18m-13 16 8 8 19-21"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<g font-size="22" font-weight="bold" fill="#fff"><text x="125" y="132">Check sales</text><text x="375" y="132">Find the gap</text><text x="625" y="132">Read the notes</text><text x="875" y="132">Pick a task</text></g>
+<g font-size="18" fill="#c6d9f1"><text x="125" y="166">Did we hit our goal?</text><text x="375" y="166">Where did we miss?</text><text x="625" y="166">What got in the way?</text><text x="875" y="166">Who can help?</text></g>
+</g></svg>

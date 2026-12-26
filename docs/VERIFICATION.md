@@ -23,7 +23,7 @@ Italy contributes €90,000 of the channel gap, Spain €25,000 and Austria €5
 - A separate disconnected Chromium scenario passed for the standalone HTML bundle, including recovery upload, reload, PDF download, reset and access to archived imports. Managed Chromium blocked direct file URLs. Playwright fulfilled the HTML from memory at a local origin with network access disabled.
 - Screenshots were captured across the primary pages and detailed flows. Overview checks ran at widths 390, 1024, 1280, 1440 and 1920. Wide tables scroll inside their panels at narrow widths. The dashboard department table fit at 1280, 1440 and 1920. The sample PDF was rendered and reviewed across two A4 pages. The sample Excel report was read back with its source sheet.
 - Node 24, npm clean installation, TypeScript, Vite production build and npm audit were checked. The audit returned zero known vulnerabilities at verification time. ExcelJS uses overrides for its unzipper and uuid dependencies.
-- The private browser-only Site received a successful deployment status. The managed Sites preview relay could not start, so an interactive hosted-origin check remains unverified. Local Chromium tests and the disconnected bundle check were independent of that relay.
+- The browser-only demo is public. A fresh Chromium session opened it without signing in, followed the guided investigation to 30 delayed deals and checked the original source notes.
 - No live provider credentials were supplied. The local analysis path, schema rejection, unsupported citations and service failure were tested. Live model accuracy, provider latency, semantic mapping output and external CRM or ERP synchronization were not verified.
 
 ## Operating limits and next steps
